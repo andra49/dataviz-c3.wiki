@@ -2,9 +2,10 @@
 This Wiki is intended to be a todo list for the time being including suggestion for change.
 
 # TODO List
-1. Add data for Germany and Japan.
-2. (Optional but important) Find color theory that matches our design.
-3. (Optional) Highlight which y-axis a line graph belong to (on hover).
+1. (Low priority) Add data for Germany and Japan.
+2. (Optional, high priority) Find color theory that matches our design.
+3. (Optional, low priority) Highlight which y-axis a line graph belong to (on hover).
+4. (High priority) Add narrative.
 
 # Suggestion List
 1. Place "Select Country" button group above the graph, so there is wider area for graph itself.
