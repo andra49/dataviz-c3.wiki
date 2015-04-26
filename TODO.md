@@ -2,7 +2,7 @@
 This Wiki is intended to be a todo list for the time being including suggestion for change.
 
 # TODO List
-1. (Low priority) Add data for Germany and Japan.
+1. ~~(Low priority) Add data for Germany and Japan.~~ done
 2. (Optional, high priority) Find color theory that matches our design.
 3. (Optional, low priority) Highlight which y-axis a line graph belong to (on hover).
 4. (High priority) Add narrative.
