@@ -9,5 +9,5 @@ This Wiki is intended to be a todo list for the time being including suggestion 
 
 # Suggestion List
 1. Place "Select Country" button group above the graph, so there is wider area for graph itself.
-2. ~~ The right margin is too wide, we can reduce it by half.~~ allocated for narration?
-3. ~~ Create a feature in which we can compare country to country by only a parameter ~~ done. next for more than one(?)).
+2. ~~The right margin is too wide, we can reduce it by half.~~ allocated for narration?
+3. ~~Create a feature in which we can compare country to country by only a parameter~~ done. next for more than one(?)).
